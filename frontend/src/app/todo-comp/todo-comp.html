@@ -1,0 +1,22 @@
+<h1>Todo</h1>
+<div class="container">
+    <div class="alert alert-warning" *ngIf="todoForm.dirty && todoForm.invalid">Enter Valid Values</div>
+    <div class="alert alert-warning" *ngIf="todoForm.dirty && targetDate.invalid">Enter Valid Target Date</div>
+    <div class="alert alert-warning" *ngIf="todoForm.dirty && desc.invalid">Enter atleast five characters in the
+        Description</div>
+    <form (ngSubmit)="!todoForm.invalid && saveTodo()" #todoForm="ngForm">
+        <fieldset class="form-group">
+            <label>Description</label>
+            <input type="text" #desc="ngModel" [(ngModel)]="todo.description" class="form-control" name="description"
+                minlength="5" required="required">
+        </fieldset>
+
+        <fieldset class="form-group">
+            <label>TargetDate</label>
+            <input type="date" #targetDate="ngModel" [(ngModel)]="todo.targetDate" class="form-control"
+                name="targetDate" required="required">
+
+        </fieldset>
+        <button type="submit" class="btn btn-success">Save</button>
+    </form>
+</div>

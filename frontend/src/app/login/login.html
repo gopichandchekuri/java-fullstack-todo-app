@@ -1,0 +1,13 @@
+<h1>Login!</h1>
+<div class="container">
+    @if (invalidLogin) {
+    <div class="alert alert-warning">{{errorMessage}}</div>
+    }
+    <!-- <small *ngIf="invalidlogin">{{errorMessage}}</small> -->
+    <div>
+        UserName:<input type="text" name="username" [(ngModel)]="username">
+        Password:<input type="password" name="password" [(ngModel)]="password">
+        <!-- UserName:{{username}} -->
+        <button (click)=handleLogin() class="btn btn-success">Login</button>
+    </div>
+</div>

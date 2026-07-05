@@ -1,0 +1,18 @@
+<h1>Welcome gopichand!</h1>
+
+<div class="container">
+    welcome {{name}}. You can manage your todos <a routerLink="/todos">here</a>
+
+</div>
+
+<div class="container">
+    click here to get a customized welcome message
+    <button (click)="getWelcomeMessageWithParameter()" class="btn btn-success">Get Welcome Message</button>
+</div>
+
+@if (messageFromService) {
+<div class="container">
+    <h2>Your customized welcome message</h2>
+    {{ messageFromService }}
+</div>
+}

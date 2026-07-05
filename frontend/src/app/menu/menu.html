@@ -1,0 +1,59 @@
+<!-- <header>
+    <nav class="navbar navbar-expand-md">
+        <div><a href="https://www.google.com/?zx=1775142290808">House of the dragons</a></div>
+        <ul class="navbar-nav">
+            <li><a href="/welcome/gopichand" class="nav-link">Home</a></li>
+            <li><a href="/todos" class="nav-link">Todos</a></li>
+
+        </ul>
+
+        <ul>
+            <li><a href="/login" class="nav-link">Login</a></li>
+            <li><a href="/logout" class="nav-link">Logout</a></li>
+        </ul>
+
+
+    </nav>
+
+</header>
+
+
+TOP MENU ELEMENTS -->
+
+
+<header>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+
+        <!-- Left side -->
+        <a class="navbar-brand" href="">Findchekuri</a>
+
+        <!-- Menu items -->
+        <ul class="navbar-nav ml-3">
+            <li class="nav-item">
+                @if (hardcodedAuthentication.isUserLoggedIn()) {
+                <a routerLink="/welcome/gopichand" class="nav-link">Home</a>
+                }
+            </li>
+            <li class="nav-item">
+                @if (hardcodedAuthentication.isUserLoggedIn()) {
+                <a routerLink="/todos" class="nav-link">Todos</a>
+                }
+            </li>
+        </ul>
+
+        <!-- Right side -->
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+                @if (!hardcodedAuthentication.isUserLoggedIn()) {
+                <a routerLink="/login" class="nav-link">Login</a>
+                }
+            </li>
+            <li class="nav-item">
+                @if (hardcodedAuthentication.isUserLoggedIn()) {
+                <a routerLink="/logout" class="nav-link">Logout</a>
+                }
+            </li>
+        </ul>
+
+    </nav>
+</header>
